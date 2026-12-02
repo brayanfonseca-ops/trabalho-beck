@@ -1,7 +1,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 
-const arquivoTarefas = path.join(__dirname, "..", "data", "tarefas.json");
+const arquivoTarefas = path.join(__dirname, "..", "..", "data", "tarefas.json");
 
 function carregarTarefas() {
   const registros = JSON.parse(fs.readFileSync(arquivoTarefas, "utf8"));

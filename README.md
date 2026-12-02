@@ -1,6 +1,6 @@
 # API de Tarefas (CRUD)
 
-API REST monolítica, pública e sem autenticação, desenvolvida com Node.js e Express. As rotas, os controladores e os dados ficam organizados em pastas simples. O arquivo `data/tarefas.json` funciona como banco de dados local: a API carrega seus registros ao iniciar e grava nele as tarefas criadas, atualizadas ou excluídas.
+API REST monolítica, pública e sem autenticação, desenvolvida com Node.js e Express. O código-fonte fica organizado na pasta `src/`, enquanto os dados permanecem em `data/`. O arquivo `data/tarefas.json` funciona como banco de dados local: a API carrega seus registros ao iniciar e grava nele as tarefas criadas, atualizadas ou excluídas.
 
 ## Requisitos
 
@@ -9,16 +9,16 @@ API REST monolítica, pública e sem autenticação, desenvolvida com Node.js e 
 
 ## Arquivos do projeto
 
-- `server.js` configura o Express, o middleware JSON e o tratamento global de erros.
-- `routes/tarefas.js` declara os endpoints de tarefas.
-- `controllers/tarefasController.js` valida requisições e executa as operações CRUD.
+- `src/server.js` configura o Express, o middleware JSON e o tratamento global de erros.
+- `src/routes/tarefas.js` declara os endpoints de tarefas.
+- `src/controllers/tarefasController.js` valida requisições e executa as operações CRUD.
 - `data/tarefas.json` contém os registros do banco simulado e é atualizado pelas operações de escrita.
-- `package.json` guarda o nome do projeto, o script de inicialização e as dependências.
+- `package.json` guarda o nome do projeto, o script de inicialização (`node src/server.js`) e as dependências.
 - `package-lock.json` é gerado pelo npm e registra as versões exatas das dependências.
 
 ## Instalação e execução
 
-Os comandos precisam ser executados na pasta `api-trabalhos`, onde estão `package.json` e `server.js`. Se o terminal estiver na pasta pai e o prompt terminar em `trabalho decisivo de beck>`, entre no projeto:
+Os comandos precisam ser executados na pasta do projeto, onde estão `package.json` e a pasta `src/`. Se o terminal estiver na pasta pai, entre no projeto:
 
 ```powershell
 cd .\api-trabalhos
@@ -157,4 +157,4 @@ git push -u origin main
 ```
 
 3. Se o GitHub solicitar autenticação, conclua o login pelo navegador ou use um token de acesso pessoal; sua senha da conta não é aceita como senha Git.
-4. Atualize a página do repositório no GitHub e confirme que `server.js`, `routes/tarefas.js`, `controllers/tarefasController.js`, `data/tarefas.json`, `package.json`, `package-lock.json`, `.gitignore` e `README.md` foram enviados. A pasta `node_modules/` é ignorada pelo Git.
+4. Atualize a página do repositório no GitHub e confirme que `src/server.js`, `src/routes/tarefas.js`, `src/controllers/tarefasController.js`, `data/tarefas.json`, `package.json`, `package-lock.json`, `.gitignore` e `README.md` foram enviados. A pasta `node_modules/` é ignorada pelo Git.
