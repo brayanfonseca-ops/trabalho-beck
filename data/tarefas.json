@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "titulo": "Estudar Node.js",
+    "descricao": "Revisar os fundamentos da plataforma Node.js."
+  },
+  {
+    "id": 2,
+    "titulo": "Criar rotas da API",
+    "descricao": "Implementar as rotas CRUD para gerenciamento de tarefas."
+  },
+  {
+    "id": 3,
+    "titulo": "Validar requisições",
+    "descricao": "Conferir IDs, campos obrigatórios e formato do JSON."
+  },
+  {
+    "id": 4,
+    "titulo": "Testar com Thunder Client",
+    "descricao": "Executar testes para cada rota da API."
+  },
+  {
+    "id": 5,
+    "titulo": "Documentar o projeto",
+    "descricao": "Finalizar o README com instruções de instalação e uso."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "api-trabalhos",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
